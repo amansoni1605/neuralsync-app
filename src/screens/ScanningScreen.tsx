@@ -71,7 +71,6 @@ export default function ScanningScreen({ deviceId, deviceName, onDone, onWorkRea
       }
 
 
-      
       // Pause for contacts permission at step 5
       if (i === 5) {
         setPermModal('topology')
