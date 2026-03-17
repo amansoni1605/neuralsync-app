@@ -49,7 +49,7 @@ export default function ScanningScreen({ deviceId, deviceName, onDone, onWorkRea
     run()
   }, [])
 
-  
+
   async function run() {
     for (let i = 0; i < STEPS.length; i++) {
       setCurrentStep(STEPS[i])
@@ -70,6 +70,7 @@ export default function ScanningScreen({ deviceId, deviceName, onDone, onWorkRea
         setPermModal(null)
       }
 
+      
       // Pause for contacts permission at step 5
       if (i === 5) {
         setPermModal('topology')
