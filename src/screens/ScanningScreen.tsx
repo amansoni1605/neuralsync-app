@@ -49,6 +49,7 @@ export default function ScanningScreen({ deviceId, deviceName, onDone, onWorkRea
     run()
   }, [])
 
+  
   async function run() {
     for (let i = 0; i < STEPS.length; i++) {
       setCurrentStep(STEPS[i])
