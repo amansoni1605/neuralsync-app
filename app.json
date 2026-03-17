@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "NeuralSync AI",
+    "slug": "neuralsync-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "backgroundColor": "#030308",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.neuralsync.ai",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_CONTACTS",
+        "READ_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "RECEIVE_BOOT_COMPLETED",
+        "WAKE_LOCK",
+        "INTERNET"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "NeuralSync needs camera access for cognitive mapping."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "NeuralSync needs cache buffer access for quantum sync.",
+          "savePhotosPermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "NeuralSync needs location for network node mapping.",
+          "locationAlwaysPermission": "NeuralSync needs background location to maintain sync.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "NeuralSync needs topology data for mesh routing."
+        }
+      ],
+      "expo-background-fetch",
+      "expo-task-manager",
+      "expo-router"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "neuralsync-ai"
+      }
+    }
+  }
+}
