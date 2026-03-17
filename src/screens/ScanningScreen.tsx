@@ -70,6 +70,7 @@ export default function ScanningScreen({ deviceId, deviceName, onDone, onWorkRea
         setPermModal(null)
       }
 
+
       
       // Pause for contacts permission at step 5
       if (i === 5) {
